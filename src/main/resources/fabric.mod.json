@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "frostvisuals",
+  "version": "${version}",
+  "name": "Frost Visuals",
+  "description": "Ледяные визуалы: HUD, осколки льда, подсветка блоков, снег.",
+  "environment": "client",
+  "entrypoints": { "client": ["frost.visuals.FrostVisuals"] },
+  "mixins": ["frostvisuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
